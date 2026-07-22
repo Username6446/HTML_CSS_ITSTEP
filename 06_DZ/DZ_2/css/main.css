@@ -1,0 +1,43 @@
+body{
+    text-align: center;
+}
+
+.text{
+    margin-top: 80px;
+}
+
+.main{
+    position: absolute;
+    margin: 200px 0px 0px 100px;
+    width: 600px;
+    height: 155px;
+}
+
+.block1{
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    border: solid #651142 3px;
+    background-color: #872d62;
+    transition: transform 2s ease;
+    transform-origin: left;
+}
+
+.block2{
+    position: absolute;
+    left: 300px;
+    width: 300px;
+    height: 150px;
+    border: solid #651142 3px;
+    background-color: #872d62;
+    transition: transform 2s ease;
+    transform-origin: right;
+}
+
+.main:hover .block1 {
+    transform: perspective(100px) rotateY(7deg);
+}
+
+.main:hover .block2 {
+    transform: perspective(100px) rotateY(-7deg);        
+}

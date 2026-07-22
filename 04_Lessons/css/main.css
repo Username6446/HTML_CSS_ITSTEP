@@ -1,0 +1,35 @@
+.img-1{
+    width: 300px;
+    float: left;
+    margin-right: 10px
+}
+
+.img-2{
+    width: 300px;
+    float: right;
+    margin-left: 10px
+}
+
+p{
+    text-align: justify;
+}
+
+h3{
+    clear: left;
+    text-align: center
+}
+
+body{
+    /* background-color: aqua;
+    background-image: url(https://thumbs.dreamstime.com/b/landscape-nature-view-background-view-window-landscape-nature-view-background-view-window-wonderful-landscape-121459679.jpg);
+    /* background-repeat: no-repeat; */
+    /* background-position-x : center;
+    background-position-y : center; */
+    /* background-size: cover; */
+    /* background-size: 100%; */
+    /* border: solid; */
+    /* background-attachment: fixed; */
+    background: blue url(https://thumbs.dreamstime.com/b/landscape-nature-view-background-view-window-landscape-nature-view-background-view-window-wonderful-landscape-121459679.jpg) no-repeat top center fixed; 
+    background-color: top center;
+    
+}

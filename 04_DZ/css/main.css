@@ -1,0 +1,43 @@
+body{
+    background: blue url(../img/horoscope_bkgr.jpg); 
+    color: white;
+    text-align: center;
+}
+
+h1{
+    text-transform: uppercase;
+}
+
+h2{
+    clear: both;
+}
+
+.img1{    
+    border: 5px solid white;
+    width: 300px;
+    float: left;
+    margin-right: 20px;
+}
+
+.img2{
+    border: 5px solid white;
+    width: 300px;
+    float: right;
+    margin-left: 20px;
+}
+
+.p1{
+    font-weight: bold;
+}
+
+.p2{
+    word-spacing: 10px;
+}
+
+hr{
+    clear: both;
+}
+
+.span1{
+    text-decoration: underline;
+}

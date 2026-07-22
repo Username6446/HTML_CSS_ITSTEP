@@ -1,0 +1,63 @@
+.round{
+    margin: 100px;
+    width: 300px;
+    height: 300px;
+    border: solid #008b8b 3px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.dot{
+    top: 147px;
+    left: 147px;
+    width: 5px;
+    height: 5px;
+    background-color: #008b8b;
+    border: solid #008b8b 3px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.mins{
+    top: 6px;
+    left: 148px;
+    width: 1px;
+    height: 140px;
+    background-color: #008b8b;
+    border: solid #008b8b 3px;
+    border-radius: 0%;
+    position: absolute;
+    animation: mins 6s linear infinite;
+    transform-origin: bottom center;
+}
+
+.hours{
+    top: 46px;
+    left: 148px;
+    width: 1px;
+    height: 100px;
+    background-color: #008b8b;
+    border: solid #008b8b 3px;
+    border-radius: 0%;
+    position: absolute;
+    animation: hours 10s linear infinite;
+    transform-origin: bottom center;
+}
+
+@keyframes mins{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes hours{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+

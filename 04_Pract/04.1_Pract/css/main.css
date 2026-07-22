@@ -1,0 +1,33 @@
+body{
+    background: url(../img/bokeh-2072271_1280.jpg) no-repeat top center fixed;
+    background-color: top center;
+    background-size: cover; 
+}
+
+.temp{
+    margin-left: 40%;
+    margin-bottom: 100px;
+    font-style: italic;
+    font-family: cursive;
+}
+
+span{
+    font-weight: bold;
+}
+
+p{
+    margin-bottom: 50px;
+}
+
+.main{
+    float: left;
+    margin-right: 30px;
+}
+
+h1{
+    margin-left: 30%;
+    
+}
+h2{
+    clear: left;
+}

@@ -1,0 +1,73 @@
+table, td, th{
+    border: solid 1px;
+}
+
+table{
+    width: 500px;
+    margin: 0 auto;
+    border-spacing: 10px;
+    border-collapse: collapse;
+    margin-top: 50px;
+}
+
+.table-1{
+    display: none;
+}
+.table-2{
+    height: 500px;
+}
+
+/* .table-2 tr:first-child{
+    background-color: antiquewhite;
+}
+
+.table-2 tr:last-child{
+    background-color:blue;
+} */
+
+/* 
+.table-2 tr:nth-child(even){
+    background-color: blueviolet;
+}
+
+.table-2 tr:nth-child(odd){
+    background-color:aqua;
+} */
+
+
+/* .table-2 tr:nth-child(4n){
+    background-color:aqua;
+} */
+
+/* .table-2 tr:nth-child(4n + 3){
+    background-color:aqua;
+} */
+
+/* .table-2 tr:nth-child(4n + 3){
+    background-color:aqua;
+} */
+
+.table-2{
+    display: none;
+}
+
+/* .container p:first-child{
+    color: green;
+} */
+
+.container p:first-of-type{
+    color: green;
+}
+.container p:last-of-type{
+    color: green;
+}
+
+.table-4{
+    height: 300px;
+}
+
+.table-4 tr:first-child td:first-child{
+    width: 150px;
+    text-align: center;
+    vertical-align: middle;
+}

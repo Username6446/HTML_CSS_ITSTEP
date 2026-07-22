@@ -1,0 +1,21 @@
+.img{
+    float: right;
+    margin-left: 10px;
+    border: 2px solid black;
+}
+
+p{
+    margin-left: 40px;
+    font-size: 16px;
+    text-align: justify;
+    /* font-size: 10px; */
+}
+
+h2{
+    clear: both;
+    color: blue;
+}
+
+span{
+    color: blue;
+}

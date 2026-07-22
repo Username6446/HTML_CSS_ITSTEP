@@ -1,0 +1,44 @@
+.container{
+    border: solid;
+    width: 1000px;
+    height: 700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly; /*space-around*/
+    align-items: stretch;
+    
+    /* box-sizing: border-box; */
+}
+
+
+.red,
+.yellow,
+.purple,
+.blue,
+.green{
+    width: 200px;
+    height: 100px;
+}
+
+.red{
+    background-color: red;
+    flex-shrink: 6;
+    order:1;
+}
+.yellow{
+    background-color: yellow;
+    flex-shrink: 1;
+}
+.purple{
+    background-color: purple;
+    flex-shrink: 1;
+}
+.blue{
+    background-color: blue;
+    flex-shrink: 1;
+}
+.green{
+    background-color: green;
+    flex-shrink: 1;
+    
+}

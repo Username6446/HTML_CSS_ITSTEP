@@ -1,0 +1,17 @@
+
+img{
+    width: 250px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.box{
+    border: solid;
+    transition: ease;
+}
+
+
+.container img:nth-child(1):hover{
+    transform: scale(2);
+    filter:grayscale(1)
+} 

@@ -1,0 +1,51 @@
+.list-1{
+    list-style-type: decimal-leading-zero;
+
+}
+
+.list-2{
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+/* 
+span{
+    font-weight: normal;
+} */
+
+.list-3{
+    list-style-image: url(../img/98250601.png);
+}
+
+body{
+    /* background-color: blanchedalmond; */
+}
+
+dl{
+    border: solid;
+    padding: 10px;
+    font-size: 18px;
+    color: brown;
+    font-style: italic;
+    /* text-align: center; */
+}
+
+dd{
+    /* text-align: center; */
+    margin: 10px;
+    padding: 20px;
+    background-color: rosybrown;
+}
+
+dt{
+    font-weight: bold;
+    color: black;
+    background-color: aquamarine;
+
+}
+
+.list-3 ul{
+    list-style-image: none;
+    list-style-type: circle;
+    
+}

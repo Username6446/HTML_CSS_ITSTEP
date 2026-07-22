@@ -1,0 +1,88 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+table{
+    width: 1000px;
+    margin: 0 auto;
+    border-spacing: 10px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 50px;
+    height: 500px
+}
+
+td{
+    text-align: center;
+}
+
+p{
+    margin-bottom: 5px;
+    font-size: 40px;
+}
+
+th{
+    margin: 10px;
+}
+
+thead{
+    height: 150px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+td:nth-child(1){
+    text-align: left;
+    padding-left: 30px;
+}
+
+thead th:nth-child(1){
+    background-color:rgb(120 135 171);
+}
+
+thead th:nth-child(2){
+    background-color:rgb(79 98 142);
+}
+
+thead th:nth-child(3){
+    background-color:rgb(46 65 114);
+}
+
+thead th:nth-child(4){
+    background-color:rgb(22 41 85);
+}
+
+thead th:nth-child(5){
+    background-color:rgb(6 21 57);
+}
+
+tr:nth-child(even) td:nth-child(odd){
+    background-color:rgb(236 236 236);
+}
+tr:nth-child(odd) td:nth-child(even){
+    background-color:rgb(231 231 231);
+}
+tr:nth-child(even) td:nth-child(even){
+    background-color:rgb(243 243 243);
+}
+tr:nth-child(odd) td:nth-child(odd){
+    background-color:rgb(219 219 219);
+}
+
+
+
+span{
+    color: dimgray;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+    border: solid 2px rgba(0, 0, 0, 0.1);    
+    padding: 10px 30px 10px 30px;
+    background-color: rgb(211 211 211);
+}
+
+tfoot{
+    text-align: center;
+    height: 100px;
+}

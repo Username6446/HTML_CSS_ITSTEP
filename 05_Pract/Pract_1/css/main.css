@@ -1,0 +1,115 @@
+
+ul{
+    text-align: center;
+}
+
+li{
+    display: inline-block;
+}
+
+a{
+    display: inline-block;
+    background-color: aqua;
+    width: 100px;
+    height: 30px;   
+    line-height: 30px;
+    color: #fff;
+    text-decoration: none;
+    
+}
+
+.menu-1 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #80FCE5;
+background: linear-gradient(90deg, rgba(128, 252, 229, 1) 0%, rgba(55, 183, 182, 1) 100%);
+    border: solid
+}
+
+
+.menu-1 a:hover{
+    background: #80FCE5;
+background: linear-gradient(90deg, rgba(128, 252, 229, 1) 0%, rgba(36, 156, 162, 1) 100%);
+}
+
+.menu-2 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #97D3F9;
+background: linear-gradient(90deg, rgba(151, 211, 249, 1) 0%, rgba(61, 115, 178, 1) 100%);
+    border: solid;
+}
+
+
+.menu-2 a:hover{
+    background: #67A9EB;
+background: linear-gradient(90deg, rgba(103, 169, 235, 1) 0%, rgba(39, 84, 150, 1) 100%);
+}
+
+.menu-3 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #A1FEB2;
+background: linear-gradient(90deg, rgba(161, 254, 178, 1) 0%, rgba(55, 183, 124, 1) 100%);
+    border: solid;
+}
+
+
+.menu-3 a:hover{
+    background: #83FE9E;
+background: linear-gradient(90deg, rgba(131, 254, 158, 1) 0%, rgba(36, 159, 109, 1) 100%);
+}
+
+.menu-4 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #BFFB9B;
+background: linear-gradient(90deg, rgba(191, 251, 155, 1) 0%, rgba(86, 178, 60, 1) 100%);
+    border: solid;
+}
+
+
+.menu-4 a:hover{
+    background: #A5F97C;
+background: linear-gradient(90deg, rgba(165, 249, 124, 1) 0%, rgba(56, 150, 38, 1) 100%);
+}
+
+.menu-5 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #F2DF91;
+background: linear-gradient(90deg, rgba(242, 223, 145, 1) 0%, rgba(178, 175, 62, 1) 100%);
+    border: solid;
+}
+
+
+.menu-5 a:hover{
+    background: #EDDD74;
+background: linear-gradient(90deg, rgba(237, 221, 116, 1) 0%, rgba(144, 150, 40, 1) 100%);
+}
+
+.menu-6 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #FCB39E;
+background: linear-gradient(90deg, rgba(252, 179, 158, 1) 0%, rgba(178, 105, 58, 1) 100%);
+    border: solid;
+}
+
+
+.menu-6 a:hover{
+    background: #FBA07F;
+background: linear-gradient(90deg, rgba(251, 160, 127, 1) 0%, rgba(150, 88, 37, 1) 100%);
+}
+
+.menu-7 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #F997CD;
+background: linear-gradient(90deg, rgba(249, 151, 205, 1) 0%, rgba(178, 61, 108, 1) 100%);
+    border: solid;
+}
+
+
+.menu-7 a:hover{
+    background: #DE67A2;
+background: linear-gradient(90deg, rgba(222, 103, 162, 1) 0%, rgba(150, 39, 76, 1) 100%);
+}
+
+.menu-8 a{ /*  всі посилання які знахлдяться в меню-1*/
+    background: #D8A2FE;
+background: linear-gradient(90deg, rgba(216, 162, 254, 1) 0%, rgba(152, 57, 177, 1) 100%);
+    border: solid;
+}
+
+
+.menu-8 a:hover{
+    background: #D483FE;
+background: linear-gradient(90deg, rgba(212, 131, 254, 1) 0%, rgba(118, 65, 164, 1) 100%);
+}
